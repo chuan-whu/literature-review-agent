@@ -1,0 +1,13 @@
+# 项目级 Codex 配置：自动化文献调研 Agent
+# 首次使用 OpenAlex MCP 如需 OAuth 登录，可执行：codex mcp login openalex
+# 使用 Zotero MCP 前请打开 Zotero 7+ 并在「设置 -> 高级」勾选“允许此计算机上的其他应用程序与 Zotero 通信”
+
+[mcp_servers.openalex]
+url = "https://mcp.openalex.org/mcp"
+
+[mcp_servers.zotero]
+command = "uvx"
+args = ["zotero-mcp-server@latest"]
+
+[mcp_servers.zotero.env]
+ZOTERO_LOCAL = "true"

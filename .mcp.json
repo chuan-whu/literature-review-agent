@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "openalex": {
+      "type": "http",
+      "url": "https://mcp.openalex.org/mcp"
+    },
+    "zotero": {
+      "command": "uvx",
+      "args": ["zotero-mcp-server@latest"],
+      "env": {
+        "ZOTERO_LOCAL": "true"
+      }
+    }
+  }
+}

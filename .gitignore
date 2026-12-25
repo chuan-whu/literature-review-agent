@@ -1,0 +1,26 @@
+# Python virtual environments & caches
+.venv/
+skills/excalidraw-diagram/references/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local Junctions (auto-created or recreated on Windows)
+.codex/skills
+.claude/skills
+.agents/skills
+
+# Heavy / local runtime artifacts in workspace
+workspace/raw/*.json
+workspace/screened/*.json
+workspace/pdfs/*.pdf
+workspace/parsed/
+workspace/notes/*.md
+workspace/deliverables/*
+!workspace/**/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.env
